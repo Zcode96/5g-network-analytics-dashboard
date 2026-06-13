@@ -1,6 +1,5 @@
 # 5g-network-analytics-dashboard
-**Settings Panel** - Toggle simulation on/off and switch between 4G and 5G modes. Shows mode-specific specs (speed, latency, MIMO configuration, capacity).
-**Network Logs** - A timestamped log panel in the sidebar that records signal drops, handovers, congestion events, and recovery notifications. Logs automatically clear after 50 entries.
+**What it does** - A data analysis and visualization project focused on measuring and interpreting 5G network performance metrics — including signal strength, throughput, latency, and coverage quality across different environments.
 **4G/5G Mode Toggle** - Switching modes adapts the entire UI:
 
 - Signal Monitor: Different base SNR/latency values and axis ranges (5G: 30dB/8ms, 4G: 18dB/35ms)
