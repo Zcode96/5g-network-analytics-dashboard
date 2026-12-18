@@ -1,28 +1,29 @@
-# 5g-network-analytics-dashboard
-**What it does** - A data analysis and visualization project focused on measuring and interpreting 5G network performance metrics — including signal strength, throughput, latency, and coverage quality across different environments.
-**4G/5G Mode Toggle** - Switching modes adapts the entire UI:
+# 5G Network Analytics Dashboard
 
-- Signal Monitor: Different base SNR/latency values and axis ranges (5G: 30dB/8ms, 4G: 18dB/35ms)
-- Health Cards: Bandwidth adjusts (2.4Gbps vs 150Mbps), device capacity changes
-- MIMO Stats: 4x4 streams for 5G, 2x2 for 4G with different efficiency levels
-- Coverage Map: 5G shows stronger signals with fewer warnings; 4G shows degraded signals and may have offline towers
+An interactive dashboard that simulates how a 4G or 5G network looks to an operator: signal quality, latency, cell health, MIMO streams and coverage. The data is simulated in the browser, so the project is about presenting network KPIs clearly, not about measuring a real network.
 
+**Live demo:** https://v0-5g-network-analytics-dashboard.vercel.app
 
+## Features
 
-**Realistic Fluctuations** - All metrics fluctuate with smooth random walks. Signal drops and latency spikes occur randomly (more frequently in 4G mode) and are logged with timestamps
+- **4G / 5G mode switch:** the whole dashboard changes its baseline values (for example about 30 dB SNR and 8 ms latency in 5G against 18 dB and 35 ms in 4G)
+- **Signal monitor:** live SNR and latency charts
+- **Health cards:** bandwidth and connected-device capacity for each mode
+- **MIMO stats:** 4x4 streams in 5G, 2x2 in 4G
+- **Coverage map:** tower status, with weaker signals and possible offline towers in 4G
+- **Network log:** signal drops and latency spikes recorded with timestamps
 
+Values move with smooth random walks, and drops and spikes are injected at random (more often in 4G mode).
 
-## Getting Started
+## Tech stack
 
-First, run the development server:
+Next.js · TypeScript · React · Recharts · Tailwind CSS · shadcn/ui
+
+## Run it locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
+Open http://localhost:3000.
